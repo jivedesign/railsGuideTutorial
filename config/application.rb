@@ -24,6 +24,7 @@ module Store
     # config.time_zone = "Central Time (US & Canada)"
     # config.eager_load_paths << Rails.root.join("extras")
 
-    config.secret_key_base = ENV["SECRET_KEY_BASE"]
+    config.secret_key_base =
+      ENV["SECRET_KEY_BASE"] || ENV["SECRET_KEY_BASE_DUMMY"]
   end
 end
